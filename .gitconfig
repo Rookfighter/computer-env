@@ -1,0 +1,9 @@
+[user]
+    email = rookfighter@posteo.org
+    name = Fabian Meyer
+[push]
+    default = current
+[core]
+    editor = nvim
+[difftool]
+    prompt = false

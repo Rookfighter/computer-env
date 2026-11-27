@@ -14,3 +14,5 @@ then
     bind '"\e[A": history-search-backward'
     bind '"\e[B": history-search-forward'
 fi
+
+eval "$(direnv hook bash)"
